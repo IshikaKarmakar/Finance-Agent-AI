@@ -1,0 +1,501 @@
+Date,Category,Description,Amount,Transaction_Type,Payment_Mode,Month,Year
+24-11-2025,Transport,Taxi,42,Expense,Cash,November,2025
+25-04-2025,Shopping,Accessories,1139,Expense,UPI,April,2025
+30-10-2025,Education,Books,760,Expense,UPI,October,2025
+22-04-2025,Bills,Gas,2569,Expense,UPI,April,2025
+15-10-2025,Bills,Gas,3432,Expense,Debit Card,October,2025
+23-04-2025,Salary,Bonus,58618,Income,UPI,April,2025
+23-03-2025,Education,Tuition,3287,Expense,Cash,March,2025
+21-04-2025,Healthcare,Medicine,618,Expense,Debit Card,April,2025
+19-02-2025,Healthcare,Lab Test,1608,Expense,UPI,February,2025
+24-08-2025,Rent,House Rent,7045,Expense,UPI,August,2025
+10-10-2025,Entertainment,Cafe,1848,Expense,Credit Card,October,2025
+23-10-2025,Bills,Electricity,3385,Expense,UPI,October,2025
+05-12-2025,Bills,Internet,3666,Expense,UPI,December,2025
+30-04-2025,Transport,Taxi,224,Expense,Debit Card,April,2025
+22-11-2025,Healthcare,Lab Test,866,Expense,Credit Card,November,2025
+18-04-2025,Entertainment,Movie,1587,Expense,Net Banking,April,2025
+22-11-2025,Shopping,Shoes,4675,Expense,Cash,November,2025
+25-08-2025,Education,Course,2711,Expense,Credit Card,August,2025
+29-01-2025,Bills,Electricity,3866,Expense,Credit Card,January,2025
+25-07-2025,Entertainment,OTT,285,Expense,Net Banking,July,2025
+11-06-2025,Bills,Mobile Recharge,3184,Expense,Debit Card,June,2025
+26-11-2025,Salary,Bonus,29363,Income,Cash,November,2025
+07-05-2025,Rent,House Rent,13830,Expense,Net Banking,May,2025
+08-08-2025,Travel,Hotel,3771,Expense,Cash,August,2025
+12-03-2025,Rent,House Rent,13085,Expense,UPI,March,2025
+26-02-2025,Shopping,Groceries,1610,Expense,Net Banking,February,2025
+02-02-2025,Education,Exam Fee,3626,Expense,Net Banking,February,2025
+09-05-2025,Rent,House Rent,5188,Expense,Net Banking,May,2025
+17-05-2025,Healthcare,Lab Test,656,Expense,Debit Card,May,2025
+22-03-2025,Salary,Bonus,20212,Income,Net Banking,March,2025
+02-04-2025,Rent,House Rent,6743,Expense,Net Banking,April,2025
+08-11-2025,Bills,Internet,1126,Expense,Cash,November,2025
+04-10-2025,Rent,House Rent,5009,Expense,Debit Card,October,2025
+10-01-2025,Transport,Taxi,215,Expense,Cash,January,2025
+30-01-2025,Bills,Electricity,2823,Expense,UPI,January,2025
+06-09-2025,Transport,Auto,419,Expense,Cash,September,2025
+07-03-2025,Salary,Monthly Salary,56031,Income,Credit Card,March,2025
+28-09-2025,Travel,Flight,3966,Expense,Net Banking,September,2025
+20-12-2025,Bills,Internet,3420,Expense,Debit Card,December,2025
+10-12-2025,Healthcare,Pharmacy,1994,Expense,UPI,December,2025
+07-05-2025,Bills,Internet,762,Expense,UPI,May,2025
+29-10-2025,Rent,House Rent,8770,Expense,UPI,October,2025
+06-02-2025,Food,Lunch,334,Expense,UPI,February,2025
+19-06-2025,Transport,Metro,293,Expense,Credit Card,June,2025
+09-12-2025,Salary,Monthly Salary,34040,Income,Net Banking,December,2025
+23-10-2025,Salary,Bonus,35925,Income,Debit Card,October,2025
+08-04-2025,Transport,Fuel,79,Expense,Credit Card,April,2025
+05-08-2025,Education,Books,4325,Expense,UPI,August,2025
+01-02-2025,Education,Books,3279,Expense,Cash,February,2025
+09-04-2025,Bills,Mobile Recharge,2696,Expense,Cash,April,2025
+05-08-2025,Shopping,Groceries,2581,Expense,Cash,August,2025
+08-02-2025,Salary,Monthly Salary,56066,Income,UPI,February,2025
+30-11-2025,Rent,House Rent,5241,Expense,Cash,November,2025
+27-03-2025,Education,Exam Fee,4478,Expense,Cash,March,2025
+25-07-2025,Food,Cafe,268,Expense,UPI,July,2025
+19-07-2025,Entertainment,Concert,1755,Expense,Credit Card,July,2025
+05-08-2025,Rent,House Rent,12973,Expense,Cash,August,2025
+01-06-2025,Bills,Gas,739,Expense,Net Banking,June,2025
+01-02-2025,Healthcare,Medicine,434,Expense,Net Banking,February,2025
+02-09-2025,Rent,House Rent,13701,Expense,UPI,September,2025
+18-09-2025,Transport,Metro,465,Expense,UPI,September,2025
+01-11-2025,Transport,Metro,375,Expense,Debit Card,November,2025
+03-03-2025,Travel,Train,2516,Expense,Net Banking,March,2025
+11-02-2025,Education,Tuition,5885,Expense,Credit Card,February,2025
+15-04-2025,Healthcare,Lab Test,1177,Expense,Debit Card,April,2025
+09-03-2025,Entertainment,Games,1086,Expense,UPI,March,2025
+05-01-2025,Salary,Monthly Salary,56896,Income,UPI,January,2025
+03-10-2025,Bills,Internet,2572,Expense,Cash,October,2025
+28-06-2025,Transport,Metro,480,Expense,Credit Card,June,2025
+26-05-2025,Shopping,Accessories,3889,Expense,Credit Card,May,2025
+10-11-2025,Rent,House Rent,5128,Expense,UPI,November,2025
+10-03-2025,Entertainment,Movie,386,Expense,Net Banking,March,2025
+21-03-2025,Entertainment,Cafe,727,Expense,Cash,March,2025
+25-06-2025,Bills,Internet,3315,Expense,Net Banking,June,2025
+08-09-2025,Entertainment,Movie,1882,Expense,UPI,September,2025
+21-11-2025,Education,Books,2766,Expense,UPI,November,2025
+20-06-2025,Shopping,Shoes,2445,Expense,Debit Card,June,2025
+10-10-2025,Education,Books,5094,Expense,UPI,October,2025
+08-02-2025,Shopping,Clothes,4769,Expense,Credit Card,February,2025
+26-10-2025,Rent,House Rent,7426,Expense,Cash,October,2025
+22-01-2025,Entertainment,Movie,896,Expense,Credit Card,January,2025
+18-04-2025,Bills,Electricity,3231,Expense,Credit Card,April,2025
+14-10-2025,Education,Course,5584,Expense,Cash,October,2025
+25-03-2025,Shopping,Clothes,3677,Expense,Cash,March,2025
+20-06-2025,Education,Course,5987,Expense,Credit Card,June,2025
+23-03-2025,Transport,Bus,225,Expense,Debit Card,March,2025
+24-04-2025,Bills,Mobile Recharge,3844,Expense,Credit Card,April,2025
+06-06-2025,Bills,Electricity,1413,Expense,Cash,June,2025
+24-07-2025,Healthcare,Medicine,1341,Expense,Credit Card,July,2025
+29-06-2025,Rent,House Rent,11548,Expense,UPI,June,2025
+01-03-2025,Entertainment,Cafe,515,Expense,Credit Card,March,2025
+20-01-2025,Transport,Fuel,335,Expense,Credit Card,January,2025
+10-06-2025,Education,Books,5466,Expense,Debit Card,June,2025
+23-10-2025,Bills,Electricity,1543,Expense,Debit Card,October,2025
+01-01-2025,Rent,House Rent,13821,Expense,Credit Card,January,2025
+09-08-2025,Transport,Taxi,370,Expense,Net Banking,August,2025
+10-06-2025,Transport,Taxi,398,Expense,Net Banking,June,2025
+08-06-2025,Education,Exam Fee,3172,Expense,Credit Card,June,2025
+11-10-2025,Shopping,Groceries,1871,Expense,Debit Card,October,2025
+13-12-2025,Shopping,Electronics,4962,Expense,Debit Card,December,2025
+08-10-2025,Food,Breakfast,411,Expense,Cash,October,2025
+09-08-2025,Travel,Hotel,5469,Expense,Debit Card,August,2025
+15-08-2025,Salary,Bonus,34005,Income,Cash,August,2025
+04-12-2025,Transport,Auto,175,Expense,Net Banking,December,2025
+21-06-2025,Transport,Metro,449,Expense,Credit Card,June,2025
+26-04-2025,Bills,Electricity,1103,Expense,UPI,April,2025
+06-05-2025,Salary,Bonus,24772,Income,Debit Card,May,2025
+19-11-2025,Travel,Trip,2092,Expense,Debit Card,November,2025
+24-07-2025,Bills,Electricity,1104,Expense,UPI,July,2025
+06-08-2025,Bills,Gas,1220,Expense,Debit Card,August,2025
+26-01-2025,Rent,House Rent,9082,Expense,Debit Card,January,2025
+10-03-2025,Salary,Bonus,54808,Income,Debit Card,March,2025
+10-11-2025,Rent,House Rent,11991,Expense,Cash,November,2025
+01-09-2025,Salary,Monthly Salary,36986,Income,Credit Card,September,2025
+24-09-2025,Salary,Bonus,35679,Income,Debit Card,September,2025
+09-02-2025,Entertainment,Games,630,Expense,Credit Card,February,2025
+13-06-2025,Rent,House Rent,6320,Expense,Cash,June,2025
+29-04-2025,Education,Course,1751,Expense,UPI,April,2025
+01-08-2025,Education,Exam Fee,3210,Expense,Debit Card,August,2025
+01-02-2025,Bills,Mobile Recharge,3911,Expense,Debit Card,February,2025
+27-10-2025,Food,Snacks,883,Expense,Debit Card,October,2025
+02-09-2025,Food,Breakfast,460,Expense,Debit Card,September,2025
+03-08-2025,Rent,House Rent,13947,Expense,Debit Card,August,2025
+23-04-2025,Entertainment,Concert,1042,Expense,UPI,April,2025
+19-07-2025,Healthcare,Pharmacy,2939,Expense,Cash,July,2025
+28-08-2025,Shopping,Clothes,4675,Expense,Debit Card,August,2025
+31-10-2025,Travel,Train,5931,Expense,UPI,October,2025
+26-11-2025,Education,Exam Fee,1611,Expense,Cash,November,2025
+26-01-2025,Entertainment,Games,926,Expense,Cash,January,2025
+21-08-2025,Healthcare,Pharmacy,1582,Expense,Credit Card,August,2025
+04-08-2025,Entertainment,Movie,1859,Expense,Debit Card,August,2025
+10-01-2025,Rent,House Rent,5853,Expense,Cash,January,2025
+29-11-2025,Transport,Bus,429,Expense,UPI,November,2025
+07-05-2025,Bills,Electricity,3937,Expense,Net Banking,May,2025
+20-03-2025,Bills,Mobile Recharge,1017,Expense,UPI,March,2025
+16-10-2025,Bills,Internet,2404,Expense,Credit Card,October,2025
+27-03-2025,Travel,Train,5474,Expense,Cash,March,2025
+09-06-2025,Transport,Bus,326,Expense,Credit Card,June,2025
+22-10-2025,Education,Course,3749,Expense,UPI,October,2025
+31-10-2025,Bills,Internet,917,Expense,Net Banking,October,2025
+03-03-2025,Travel,Train,6911,Expense,Credit Card,March,2025
+30-09-2025,Education,Tuition,5919,Expense,UPI,September,2025
+17-09-2025,Healthcare,Pharmacy,251,Expense,Debit Card,September,2025
+24-02-2025,Education,Exam Fee,3467,Expense,Cash,February,2025
+11-08-2025,Shopping,Electronics,4574,Expense,Net Banking,August,2025
+03-10-2025,Salary,Bonus,50465,Income,Net Banking,October,2025
+18-05-2025,Healthcare,Medicine,1205,Expense,Credit Card,May,2025
+19-08-2025,Bills,Mobile Recharge,3573,Expense,Net Banking,August,2025
+09-11-2025,Education,Books,3255,Expense,Debit Card,November,2025
+16-06-2025,Shopping,Shoes,4294,Expense,Credit Card,June,2025
+13-05-2025,Healthcare,Lab Test,1345,Expense,Net Banking,May,2025
+06-01-2025,Rent,House Rent,8130,Expense,Cash,January,2025
+28-07-2025,Salary,Monthly Salary,56384,Income,Debit Card,July,2025
+27-11-2025,Salary,Monthly Salary,49371,Income,UPI,November,2025
+31-05-2025,Bills,Water,2156,Expense,Credit Card,May,2025
+06-12-2025,Travel,Trip,3523,Expense,Net Banking,December,2025
+29-09-2025,Healthcare,Lab Test,1942,Expense,Credit Card,September,2025
+26-12-2025,Salary,Bonus,37754,Income,Credit Card,December,2025
+29-04-2025,Transport,Metro,399,Expense,Credit Card,April,2025
+03-03-2025,Rent,House Rent,8033,Expense,Cash,March,2025
+05-09-2025,Entertainment,Cafe,1633,Expense,Net Banking,September,2025
+02-11-2025,Entertainment,OTT,355,Expense,Credit Card,November,2025
+27-04-2025,Healthcare,Lab Test,934,Expense,UPI,April,2025
+29-12-2025,Rent,House Rent,7073,Expense,UPI,December,2025
+28-01-2025,Rent,House Rent,9786,Expense,Debit Card,January,2025
+22-02-2025,Food,Breakfast,687,Expense,Debit Card,February,2025
+03-09-2025,Salary,Monthly Salary,42328,Income,UPI,September,2025
+10-05-2025,Salary,Monthly Salary,27476,Income,Debit Card,May,2025
+09-09-2025,Transport,Bus,325,Expense,Cash,September,2025
+18-03-2025,Travel,Train,2989,Expense,Cash,March,2025
+02-03-2025,Rent,House Rent,11818,Expense,Net Banking,March,2025
+14-07-2025,Salary,Bonus,49014,Income,Net Banking,July,2025
+08-08-2025,Entertainment,Cafe,1314,Expense,UPI,August,2025
+09-11-2025,Transport,Metro,420,Expense,Cash,November,2025
+16-05-2025,Transport,Metro,110,Expense,Cash,May,2025
+10-10-2025,Transport,Bus,110,Expense,Debit Card,October,2025
+19-08-2025,Travel,Hotel,4349,Expense,UPI,August,2025
+29-04-2025,Entertainment,Games,1597,Expense,Debit Card,April,2025
+06-02-2025,Bills,Gas,1583,Expense,Cash,February,2025
+06-08-2025,Transport,Metro,308,Expense,Cash,August,2025
+17-05-2025,Shopping,Clothes,884,Expense,Cash,May,2025
+07-06-2025,Travel,Hotel,6635,Expense,Debit Card,June,2025
+05-03-2025,Salary,Bonus,39928,Income,Credit Card,March,2025
+14-09-2025,Rent,House Rent,13090,Expense,UPI,September,2025
+03-11-2025,Food,Breakfast,542,Expense,Net Banking,November,2025
+09-05-2025,Food,Dinner,193,Expense,Net Banking,May,2025
+28-10-2025,Food,Breakfast,883,Expense,Net Banking,October,2025
+21-01-2025,Shopping,Accessories,4154,Expense,Debit Card,January,2025
+23-05-2025,Shopping,Groceries,3870,Expense,UPI,May,2025
+29-08-2025,Healthcare,Lab Test,1872,Expense,Credit Card,August,2025
+10-12-2025,Transport,Metro,469,Expense,Credit Card,December,2025
+30-07-2025,Salary,Bonus,38888,Income,Net Banking,July,2025
+19-01-2025,Salary,Bonus,25771,Income,Credit Card,January,2025
+15-06-2025,Transport,Fuel,425,Expense,Net Banking,June,2025
+01-01-2025,Rent,House Rent,12569,Expense,UPI,January,2025
+07-04-2025,Rent,House Rent,10927,Expense,Debit Card,April,2025
+27-01-2025,Bills,Gas,1593,Expense,Cash,January,2025
+28-05-2025,Salary,Monthly Salary,51766,Income,UPI,May,2025
+19-11-2025,Travel,Flight,7047,Expense,Cash,November,2025
+09-06-2025,Rent,House Rent,5224,Expense,UPI,June,2025
+26-04-2025,Transport,Bus,266,Expense,Cash,April,2025
+13-09-2025,Entertainment,Games,1192,Expense,Debit Card,September,2025
+05-09-2025,Salary,Bonus,35973,Income,Net Banking,September,2025
+16-03-2025,Education,Course,2061,Expense,UPI,March,2025
+22-05-2025,Education,Tuition,3284,Expense,UPI,May,2025
+25-05-2025,Entertainment,Cafe,1865,Expense,Net Banking,May,2025
+04-12-2025,Salary,Bonus,29738,Income,Net Banking,December,2025
+05-09-2025,Healthcare,Pharmacy,1561,Expense,Debit Card,September,2025
+14-06-2025,Bills,Water,3356,Expense,Net Banking,June,2025
+16-07-2025,Bills,Mobile Recharge,3676,Expense,UPI,July,2025
+12-06-2025,Salary,Bonus,44984,Income,Cash,June,2025
+11-09-2025,Food,Snacks,229,Expense,Net Banking,September,2025
+19-06-2025,Transport,Fuel,477,Expense,UPI,June,2025
+27-09-2025,Salary,Monthly Salary,21005,Income,Debit Card,September,2025
+02-12-2025,Shopping,Groceries,912,Expense,Credit Card,December,2025
+23-06-2025,Travel,Trip,6174,Expense,UPI,June,2025
+18-06-2025,Rent,House Rent,11226,Expense,Debit Card,June,2025
+05-10-2025,Food,Lunch,732,Expense,Cash,October,2025
+20-11-2025,Entertainment,Movie,615,Expense,Debit Card,November,2025
+20-02-2025,Transport,Metro,257,Expense,Credit Card,February,2025
+15-01-2025,Food,Lunch,432,Expense,Credit Card,January,2025
+03-07-2025,Healthcare,Doctor Visit,1964,Expense,Cash,July,2025
+29-09-2025,Education,Course,5136,Expense,Cash,September,2025
+31-03-2025,Transport,Fuel,342,Expense,Net Banking,March,2025
+16-12-2025,Bills,Gas,2538,Expense,Cash,December,2025
+29-04-2025,Salary,Bonus,36644,Income,Credit Card,April,2025
+08-12-2025,Food,Breakfast,576,Expense,Net Banking,December,2025
+22-03-2025,Transport,Taxi,256,Expense,Net Banking,March,2025
+03-06-2025,Education,Exam Fee,2548,Expense,Credit Card,June,2025
+12-04-2025,Education,Books,4458,Expense,Cash,April,2025
+15-07-2025,Travel,Hotel,3440,Expense,Credit Card,July,2025
+12-01-2025,Education,Books,2748,Expense,Net Banking,January,2025
+18-12-2025,Food,Cafe,720,Expense,Credit Card,December,2025
+28-04-2025,Travel,Hotel,7069,Expense,Cash,April,2025
+22-11-2025,Bills,Internet,3043,Expense,Cash,November,2025
+18-11-2025,Transport,Bus,492,Expense,Credit Card,November,2025
+14-08-2025,Food,Breakfast,693,Expense,Cash,August,2025
+16-02-2025,Entertainment,Concert,819,Expense,Cash,February,2025
+13-04-2025,Shopping,Electronics,4718,Expense,Net Banking,April,2025
+14-09-2025,Entertainment,OTT,1850,Expense,Credit Card,September,2025
+04-09-2025,Entertainment,Games,1678,Expense,UPI,September,2025
+28-08-2025,Transport,Metro,102,Expense,Debit Card,August,2025
+13-10-2025,Healthcare,Pharmacy,569,Expense,UPI,October,2025
+16-05-2025,Rent,House Rent,7024,Expense,Credit Card,May,2025
+11-12-2025,Entertainment,Concert,1347,Expense,Credit Card,December,2025
+25-02-2025,Bills,Electricity,2431,Expense,Net Banking,February,2025
+15-10-2025,Healthcare,Doctor Visit,2698,Expense,UPI,October,2025
+22-11-2025,Salary,Bonus,39804,Income,UPI,November,2025
+13-03-2025,Food,Breakfast,138,Expense,Debit Card,March,2025
+01-03-2025,Transport,Auto,150,Expense,Cash,March,2025
+18-07-2025,Salary,Bonus,44314,Income,Net Banking,July,2025
+21-03-2025,Education,Books,5865,Expense,Debit Card,March,2025
+12-11-2025,Education,Books,2791,Expense,Credit Card,November,2025
+22-04-2025,Salary,Monthly Salary,49143,Income,Credit Card,April,2025
+20-02-2025,Healthcare,Lab Test,2430,Expense,UPI,February,2025
+23-07-2025,Entertainment,Movie,538,Expense,Debit Card,July,2025
+16-02-2025,Bills,Gas,3128,Expense,UPI,February,2025
+26-01-2025,Healthcare,Doctor Visit,1197,Expense,Net Banking,January,2025
+16-04-2025,Transport,Auto,454,Expense,Cash,April,2025
+28-10-2025,Bills,Water,3830,Expense,Credit Card,October,2025
+17-03-2025,Travel,Hotel,523,Expense,Cash,March,2025
+08-03-2025,Rent,House Rent,9106,Expense,UPI,March,2025
+05-12-2025,Food,Lunch,234,Expense,Credit Card,December,2025
+02-05-2025,Travel,Train,3152,Expense,Cash,May,2025
+16-05-2025,Food,Cafe,229,Expense,Net Banking,May,2025
+28-02-2025,Transport,Fuel,273,Expense,Credit Card,February,2025
+20-09-2025,Travel,Trip,1393,Expense,Net Banking,September,2025
+24-04-2025,Travel,Hotel,855,Expense,Debit Card,April,2025
+26-11-2025,Food,Cafe,162,Expense,Debit Card,November,2025
+07-08-2025,Transport,Fuel,281,Expense,UPI,August,2025
+11-02-2025,Healthcare,Doctor Visit,2691,Expense,UPI,February,2025
+06-03-2025,Entertainment,Cafe,1428,Expense,Net Banking,March,2025
+31-12-2025,Healthcare,Lab Test,1760,Expense,Debit Card,December,2025
+16-09-2025,Travel,Train,4024,Expense,UPI,September,2025
+02-12-2025,Rent,House Rent,8522,Expense,Debit Card,December,2025
+27-04-2025,Education,Exam Fee,3276,Expense,Debit Card,April,2025
+01-08-2025,Transport,Fuel,190,Expense,Credit Card,August,2025
+07-12-2025,Entertainment,OTT,916,Expense,Debit Card,December,2025
+04-02-2025,Transport,Bus,455,Expense,UPI,February,2025
+10-08-2025,Transport,Taxi,411,Expense,Cash,August,2025
+12-10-2025,Food,Snacks,700,Expense,Net Banking,October,2025
+18-06-2025,Transport,Taxi,240,Expense,Debit Card,June,2025
+27-01-2025,Entertainment,Games,1379,Expense,Credit Card,January,2025
+23-02-2025,Travel,Flight,4656,Expense,Cash,February,2025
+03-12-2025,Salary,Monthly Salary,34696,Income,Credit Card,December,2025
+12-10-2025,Healthcare,Lab Test,670,Expense,Net Banking,October,2025
+26-04-2025,Education,Books,5095,Expense,Net Banking,April,2025
+03-12-2025,Entertainment,OTT,209,Expense,Credit Card,December,2025
+26-12-2025,Entertainment,Games,845,Expense,UPI,December,2025
+03-04-2025,Shopping,Groceries,4939,Expense,UPI,April,2025
+14-03-2025,Food,Snacks,193,Expense,Cash,March,2025
+12-07-2025,Education,Tuition,4216,Expense,Cash,July,2025
+09-07-2025,Entertainment,Games,1627,Expense,Net Banking,July,2025
+02-11-2025,Transport,Bus,482,Expense,Cash,November,2025
+22-03-2025,Travel,Train,907,Expense,Credit Card,March,2025
+15-08-2025,Education,Exam Fee,4478,Expense,Debit Card,August,2025
+20-05-2025,Bills,Gas,3592,Expense,UPI,May,2025
+26-06-2025,Education,Tuition,1408,Expense,Net Banking,June,2025
+07-09-2025,Rent,House Rent,10053,Expense,Cash,September,2025
+22-07-2025,Travel,Train,948,Expense,Cash,July,2025
+04-06-2025,Bills,Water,3643,Expense,Credit Card,June,2025
+29-05-2025,Healthcare,Medicine,691,Expense,Debit Card,May,2025
+09-08-2025,Shopping,Groceries,1358,Expense,Net Banking,August,2025
+27-12-2025,Bills,Gas,2549,Expense,Credit Card,December,2025
+06-02-2025,Education,Exam Fee,846,Expense,UPI,February,2025
+24-08-2025,Transport,Taxi,471,Expense,Net Banking,August,2025
+08-08-2025,Travel,Trip,3813,Expense,Credit Card,August,2025
+28-02-2025,Education,Tuition,670,Expense,Cash,February,2025
+13-11-2025,Salary,Monthly Salary,43714,Income,Debit Card,November,2025
+24-02-2025,Bills,Gas,2284,Expense,Debit Card,February,2025
+26-09-2025,Transport,Taxi,232,Expense,Credit Card,September,2025
+24-04-2025,Healthcare,Doctor Visit,3391,Expense,UPI,April,2025
+19-09-2025,Transport,Auto,301,Expense,Cash,September,2025
+28-06-2025,Healthcare,Doctor Visit,3179,Expense,Cash,June,2025
+22-02-2025,Shopping,Shoes,2396,Expense,Cash,February,2025
+05-11-2025,Shopping,Shoes,917,Expense,Debit Card,November,2025
+26-08-2025,Travel,Trip,6724,Expense,Net Banking,August,2025
+26-11-2025,Travel,Hotel,3147,Expense,Cash,November,2025
+14-08-2025,Transport,Fuel,270,Expense,Credit Card,August,2025
+21-05-2025,Travel,Hotel,960,Expense,Net Banking,May,2025
+07-02-2025,Entertainment,Concert,1095,Expense,UPI,February,2025
+30-01-2025,Healthcare,Medicine,1375,Expense,UPI,January,2025
+11-11-2025,Travel,Trip,4653,Expense,Debit Card,November,2025
+25-10-2025,Rent,House Rent,5672,Expense,Net Banking,October,2025
+30-11-2025,Bills,Gas,1816,Expense,Debit Card,November,2025
+14-09-2025,Shopping,Groceries,806,Expense,UPI,September,2025
+25-06-2025,Transport,Metro,288,Expense,UPI,June,2025
+07-05-2025,Salary,Monthly Salary,48797,Income,Credit Card,May,2025
+10-07-2025,Entertainment,Concert,943,Expense,Credit Card,July,2025
+14-12-2025,Travel,Hotel,928,Expense,UPI,December,2025
+18-06-2025,Transport,Fuel,315,Expense,Credit Card,June,2025
+10-05-2025,Travel,Flight,7653,Expense,Credit Card,May,2025
+11-02-2025,Travel,Flight,5936,Expense,Credit Card,February,2025
+08-06-2025,Education,Books,1556,Expense,Credit Card,June,2025
+14-10-2025,Education,Tuition,5771,Expense,Cash,October,2025
+10-12-2025,Rent,House Rent,6531,Expense,Net Banking,December,2025
+05-07-2025,Food,Breakfast,471,Expense,Cash,July,2025
+20-04-2025,Healthcare,Pharmacy,3338,Expense,Cash,April,2025
+26-04-2025,Shopping,Clothes,1569,Expense,Credit Card,April,2025
+21-02-2025,Rent,House Rent,13843,Expense,Credit Card,February,2025
+13-11-2025,Shopping,Shoes,3386,Expense,Cash,November,2025
+03-04-2025,Travel,Flight,7127,Expense,Debit Card,April,2025
+23-01-2025,Education,Course,3484,Expense,Debit Card,January,2025
+09-11-2025,Entertainment,Concert,1690,Expense,Cash,November,2025
+01-10-2025,Bills,Mobile Recharge,1767,Expense,Cash,October,2025
+08-07-2025,Travel,Trip,4109,Expense,Credit Card,July,2025
+15-07-2025,Rent,House Rent,13641,Expense,Cash,July,2025
+13-04-2025,Travel,Hotel,1633,Expense,UPI,April,2025
+25-11-2025,Salary,Monthly Salary,44327,Income,Net Banking,November,2025
+05-03-2025,Entertainment,OTT,321,Expense,Credit Card,March,2025
+19-08-2025,Rent,House Rent,7414,Expense,UPI,August,2025
+24-04-2025,Salary,Monthly Salary,42910,Income,Debit Card,April,2025
+28-01-2025,Education,Tuition,4612,Expense,Cash,January,2025
+17-07-2025,Transport,Metro,221,Expense,UPI,July,2025
+13-06-2025,Transport,Taxi,459,Expense,Cash,June,2025
+12-03-2025,Food,Cafe,393,Expense,Cash,March,2025
+28-12-2025,Salary,Monthly Salary,49399,Income,UPI,December,2025
+10-01-2025,Entertainment,OTT,591,Expense,Net Banking,January,2025
+08-11-2025,Rent,House Rent,11934,Expense,Credit Card,November,2025
+02-05-2025,Entertainment,Movie,399,Expense,Cash,May,2025
+03-08-2025,Travel,Train,4244,Expense,UPI,August,2025
+13-09-2025,Travel,Train,4891,Expense,Net Banking,September,2025
+22-10-2025,Bills,Water,3443,Expense,Credit Card,October,2025
+08-08-2025,Food,Breakfast,729,Expense,Cash,August,2025
+20-10-2025,Education,Books,2034,Expense,Net Banking,October,2025
+04-07-2025,Transport,Auto,299,Expense,Net Banking,July,2025
+17-09-2025,Rent,House Rent,5333,Expense,Debit Card,September,2025
+23-01-2025,Education,Tuition,3558,Expense,UPI,January,2025
+02-07-2025,Transport,Metro,206,Expense,UPI,July,2025
+25-10-2025,Healthcare,Medicine,746,Expense,Credit Card,October,2025
+07-10-2025,Healthcare,Doctor Visit,2832,Expense,Debit Card,October,2025
+23-12-2025,Salary,Monthly Salary,31945,Income,UPI,December,2025
+23-08-2025,Food,Dinner,400,Expense,UPI,August,2025
+13-04-2025,Food,Breakfast,423,Expense,Net Banking,April,2025
+23-07-2025,Rent,House Rent,12756,Expense,UPI,July,2025
+28-11-2025,Bills,Internet,1671,Expense,UPI,November,2025
+02-12-2025,Healthcare,Medicine,1319,Expense,Credit Card,December,2025
+12-08-2025,Education,Exam Fee,4102,Expense,Credit Card,August,2025
+06-04-2025,Salary,Bonus,52605,Income,Net Banking,April,2025
+17-05-2025,Transport,Fuel,402,Expense,UPI,May,2025
+09-08-2025,Travel,Flight,7236,Expense,Net Banking,August,2025
+31-05-2025,Healthcare,Medicine,620,Expense,Credit Card,May,2025
+05-12-2025,Entertainment,Concert,777,Expense,Net Banking,December,2025
+07-08-2025,Shopping,Electronics,3936,Expense,Debit Card,August,2025
+22-01-2025,Healthcare,Pharmacy,2718,Expense,Credit Card,January,2025
+24-11-2025,Food,Cafe,176,Expense,Credit Card,November,2025
+20-09-2025,Shopping,Shoes,555,Expense,Net Banking,September,2025
+14-12-2025,Salary,Monthly Salary,22280,Income,UPI,December,2025
+01-05-2025,Healthcare,Pharmacy,1683,Expense,Net Banking,May,2025
+17-01-2025,Travel,Trip,1756,Expense,Credit Card,January,2025
+10-07-2025,Salary,Monthly Salary,25038,Income,Net Banking,July,2025
+07-07-2025,Education,Tuition,3075,Expense,Cash,July,2025
+28-02-2025,Food,Dinner,853,Expense,Debit Card,February,2025
+23-09-2025,Education,Books,5101,Expense,Credit Card,September,2025
+14-05-2025,Salary,Bonus,34062,Income,Debit Card,May,2025
+13-04-2025,Transport,Bus,99,Expense,Debit Card,April,2025
+30-03-2025,Salary,Bonus,25753,Income,Credit Card,March,2025
+30-12-2025,Transport,Auto,311,Expense,Credit Card,December,2025
+03-06-2025,Shopping,Electronics,1726,Expense,Net Banking,June,2025
+25-04-2025,Transport,Metro,132,Expense,Cash,April,2025
+10-09-2025,Food,Snacks,469,Expense,Net Banking,September,2025
+08-07-2025,Salary,Monthly Salary,56152,Income,Net Banking,July,2025
+14-02-2025,Transport,Fuel,188,Expense,Debit Card,February,2025
+27-09-2025,Education,Books,3854,Expense,Cash,September,2025
+12-06-2025,Transport,Fuel,260,Expense,Net Banking,June,2025
+26-06-2025,Shopping,Accessories,4816,Expense,Cash,June,2025
+08-03-2025,Education,Books,4619,Expense,UPI,March,2025
+23-09-2025,Shopping,Shoes,2791,Expense,Cash,September,2025
+15-06-2025,Bills,Gas,1917,Expense,Credit Card,June,2025
+10-02-2025,Entertainment,Cafe,552,Expense,Credit Card,February,2025
+06-03-2025,Entertainment,Cafe,1408,Expense,UPI,March,2025
+15-09-2025,Shopping,Shoes,1563,Expense,Net Banking,September,2025
+06-11-2025,Healthcare,Medicine,2508,Expense,UPI,November,2025
+11-02-2025,Food,Snacks,756,Expense,Credit Card,February,2025
+30-11-2025,Bills,Gas,3641,Expense,Debit Card,November,2025
+13-11-2025,Food,Snacks,609,Expense,Credit Card,November,2025
+25-11-2025,Entertainment,OTT,1139,Expense,Debit Card,November,2025
+02-06-2025,Salary,Monthly Salary,24782,Income,Cash,June,2025
+14-08-2025,Education,Exam Fee,4466,Expense,Cash,August,2025
+24-06-2025,Travel,Hotel,1676,Expense,Credit Card,June,2025
+26-06-2025,Education,Tuition,1571,Expense,Net Banking,June,2025
+15-10-2025,Transport,Metro,193,Expense,Debit Card,October,2025
+04-03-2025,Entertainment,OTT,1070,Expense,Cash,March,2025
+19-02-2025,Food,Cafe,397,Expense,Net Banking,February,2025
+03-08-2025,Bills,Internet,1154,Expense,Net Banking,August,2025
+10-06-2025,Bills,Water,3625,Expense,Debit Card,June,2025
+21-09-2025,Salary,Bonus,52686,Income,Debit Card,September,2025
+12-01-2025,Transport,Auto,231,Expense,Debit Card,January,2025
+04-05-2025,Bills,Internet,2889,Expense,UPI,May,2025
+26-01-2025,Entertainment,Cafe,1163,Expense,Debit Card,January,2025
+27-05-2025,Rent,House Rent,5133,Expense,Debit Card,May,2025
+10-03-2025,Entertainment,Games,1639,Expense,Debit Card,March,2025
+07-07-2025,Food,Lunch,510,Expense,Net Banking,July,2025
+15-10-2025,Bills,Gas,1984,Expense,Credit Card,October,2025
+07-02-2025,Education,Exam Fee,4630,Expense,Net Banking,February,2025
+24-05-2025,Travel,Train,6073,Expense,Cash,May,2025
+19-02-2025,Education,Tuition,3557,Expense,Net Banking,February,2025
+07-07-2025,Shopping,Accessories,1930,Expense,Net Banking,July,2025
+25-07-2025,Rent,House Rent,5659,Expense,UPI,July,2025
+12-03-2025,Healthcare,Pharmacy,3493,Expense,Net Banking,March,2025
+22-08-2025,Shopping,Shoes,4523,Expense,Credit Card,August,2025
+10-11-2025,Healthcare,Pharmacy,865,Expense,Net Banking,November,2025
+03-06-2025,Travel,Trip,3255,Expense,Net Banking,June,2025
+03-06-2025,Salary,Bonus,21090,Income,Credit Card,June,2025
+11-12-2025,Transport,Auto,243,Expense,Credit Card,December,2025
+19-12-2025,Food,Cafe,711,Expense,Credit Card,December,2025
+02-12-2025,Travel,Flight,5231,Expense,UPI,December,2025
+26-10-2025,Salary,Bonus,31174,Income,Cash,October,2025
+15-12-2025,Bills,Gas,629,Expense,UPI,December,2025
+08-04-2025,Food,Breakfast,551,Expense,Debit Card,April,2025
+19-03-2025,Education,Exam Fee,2170,Expense,Net Banking,March,2025
+10-11-2025,Salary,Monthly Salary,24081,Income,Net Banking,November,2025
+17-04-2025,Rent,House Rent,10325,Expense,Net Banking,April,2025
+12-07-2025,Healthcare,Pharmacy,909,Expense,Net Banking,July,2025
+25-06-2025,Rent,House Rent,10804,Expense,Net Banking,June,2025
+05-09-2025,Bills,Internet,1509,Expense,Net Banking,September,2025
+02-06-2025,Bills,Internet,1719,Expense,Cash,June,2025
+20-12-2025,Salary,Bonus,40777,Income,Credit Card,December,2025
+14-10-2025,Entertainment,Movie,739,Expense,Net Banking,October,2025
+13-12-2025,Rent,House Rent,11220,Expense,Credit Card,December,2025
+16-03-2025,Entertainment,Games,236,Expense,UPI,March,2025
+27-06-2025,Salary,Bonus,36806,Income,Cash,June,2025
+14-04-2025,Rent,House Rent,9442,Expense,Cash,April,2025
+25-02-2025,Travel,Flight,6569,Expense,Cash,February,2025
+26-01-2025,Rent,House Rent,8697,Expense,UPI,January,2025
+21-02-2025,Education,Exam Fee,3205,Expense,UPI,February,2025
+15-12-2025,Shopping,Accessories,342,Expense,Cash,December,2025
+28-07-2025,Salary,Monthly Salary,51290,Income,Credit Card,July,2025
+14-06-2025,Entertainment,Movie,1472,Expense,UPI,June,2025
+30-11-2025,Travel,Train,2402,Expense,Cash,November,2025
+02-08-2025,Shopping,Groceries,597,Expense,Debit Card,August,2025
+06-04-2025,Entertainment,Movie,1945,Expense,UPI,April,2025
+02-06-2025,Travel,Train,5437,Expense,Credit Card,June,2025
+26-05-2025,Salary,Bonus,55605,Income,Cash,May,2025
+16-09-2025,Salary,Monthly Salary,37880,Income,UPI,September,2025
+19-06-2025,Shopping,Electronics,4059,Expense,Cash,June,2025
+08-01-2025,Healthcare,Lab Test,3438,Expense,Net Banking,January,2025
+12-12-2025,Bills,Gas,1218,Expense,Debit Card,December,2025
+07-08-2025,Rent,House Rent,10372,Expense,Debit Card,August,2025
+09-12-2025,Transport,Metro,124,Expense,Debit Card,December,2025
+15-06-2025,Bills,Internet,527,Expense,Debit Card,June,2025
+01-05-2025,Salary,Bonus,37497,Income,Credit Card,May,2025
+26-10-2025,Travel,Hotel,593,Expense,Credit Card,October,2025
+21-12-2025,Bills,Electricity,754,Expense,Debit Card,December,2025
+07-06-2025,Shopping,Accessories,3621,Expense,Credit Card,June,2025
+20-12-2025,Transport,Taxi,357,Expense,Credit Card,December,2025
+11-11-2025,Bills,Water,1397,Expense,Debit Card,November,2025
+20-03-2025,Salary,Bonus,59697,Income,Debit Card,March,2025
+26-12-2025,Rent,House Rent,12714,Expense,Cash,December,2025
+15-12-2025,Travel,Train,7652,Expense,Net Banking,December,2025
+17-08-2025,Rent,House Rent,10927,Expense,Net Banking,August,2025
+27-02-2025,Food,Snacks,660,Expense,Cash,February,2025
+21-10-2025,Rent,House Rent,7455,Expense,Credit Card,October,2025
+24-09-2025,Salary,Monthly Salary,27617,Income,Net Banking,September,2025
+08-09-2025,Transport,Auto,490,Expense,Debit Card,September,2025
+29-01-2025,Salary,Bonus,28647,Income,Debit Card,January,2025
+16-10-2025,Food,Cafe,672,Expense,Credit Card,October,2025
+12-01-2025,Education,Books,2584,Expense,Cash,January,2025
+24-10-2025,Transport,Fuel,53,Expense,Credit Card,October,2025
+25-12-2025,Transport,Bus,307,Expense,UPI,December,2025
