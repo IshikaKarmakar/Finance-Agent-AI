@@ -1,12 +1,20 @@
 import os
 from typing import Optional
-from langchain_openai import ChatOpenAI
 
-# Safe multi-version agent imports
+from langchain_google_genai import ChatGoogleGenerativeAI
+
+# Safe imports for different LangChain versions
 try:
     from langchain.agents import AgentExecutor, create_tool_calling_agent
 except ImportError:
-    from langchain_classic.agents import AgentExecutor, create_tool_calling_agent
+    try:
+        from langchain.agents.agent import AgentExecutor
+        from langchain.agents.tool_calling_agent.base import create_tool_calling_agent
+    except ImportError:
+        from langchain_classic.agents import (
+            AgentExecutor,
+            create_tool_calling_agent,
+        )
 
 from tools import ALL_TOOLS
 from prompt import get_agent_prompt
@@ -14,42 +22,40 @@ from prompt import get_agent_prompt
 
 def initialize_finance_agent(
     api_key: Optional[str] = None,
-    model_name: str = "gpt-4o-mini",
+    model_name: str = "gemini-3.6-flash",
     temperature: float = 0.0,
-    verbose: bool = True
+    verbose: bool = True,
 ) -> AgentExecutor:
     """
-    Initializes and returns a LangChain AgentExecutor equipped with
-    custom personal finance tools and structured prompts.
+    Initialize the Finance AI Agent.
     """
-    effective_api_key = api_key or os.environ.get("OPENAI_API_KEY")
-    
-    if not effective_api_key:
-        raise ValueError("Missing OpenAI API Key. Provide it via parameter or OPENAI_API_KEY environment variable.")
 
-    # 1. Initialize the LLM
-    llm = ChatOpenAI(
-        api_key=effective_api_key,
-        model=model_name,
-        temperature=temperature
+    effective_api_key = api_key or os.environ.get("GOOGLE_API_KEY")
+
+    if not effective_api_key:
+        raise ValueError("Missing GOOGLE_API_KEY.")
+
+    # Initialize Gemini
+    llm = ChatGoogleGenerativeAI(
+        google_api_key=effective_api_key,
+        model=model_name,   # <-- Uses the model selected in Streamlit
+        temperature=temperature,
     )
 
-    # 2. Get the structured chat prompt
+    # Prompt
     prompt = get_agent_prompt()
 
-    # 3. Create the LangChain Tool-Calling Agent
+    # Agent
     agent = create_tool_calling_agent(
         llm=llm,
         tools=ALL_TOOLS,
-        prompt=prompt
+        prompt=prompt,
     )
 
-    # 4. Construct and return the Executor
-    agent_executor = AgentExecutor(
+    # Executor
+    return AgentExecutor(
         agent=agent,
         tools=ALL_TOOLS,
         verbose=verbose,
-        handle_parsing_errors=True
+        handle_parsing_errors=True,
     )
-
-    return agent_executor
